@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: '3.12'
-  version: "3.17.8"
+  version: "3.17.9"
 
 package:
   name: sphinx-autodoc-typehints
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sphinx-autodoc-typehints/sphinx_autodoc_typehints-${{ version }}.tar.gz
-  sha256: 7517f5983d75337a270e76d47bd9b65b55549af5a616895c42d31cd1d348aada
+  sha256: 4ae2b555c6393b8893ef15e0f133dceabe1878e08343ee938b13dd22075af7cb
 
 build:
   number: 0
