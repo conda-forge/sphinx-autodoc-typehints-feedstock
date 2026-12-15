@@ -24,14 +24,14 @@ requirements:
     - hatch-vcs >=0.5
     # python-sbom[hatch]
     - hatchling >=1.32.4
-    - python-sbom
+    - python-sbom-backend >=0.1
     - pip
   run:
     - python >=${{ python_min }}
+    - docutils >=0.21
+    - pygments >=2.17
     - sphinx >=9.1
     - typing_extensions >=4.16
-    - pygments >=2.17
-    - docutils >=0.21
 
 tests:
   - python:
