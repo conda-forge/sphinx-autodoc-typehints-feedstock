@@ -22,7 +22,7 @@ requirements:
     - python ${{ python_min }}.*
     - hatch-fancy-pypi-readme >=25.1
     - hatch-vcs >=0.5
-    # python-sbom[hatch]
+    - python-sbom
     - hatchling >=1.32.4
     - python-sbom-backend >=0.1
     - pip
